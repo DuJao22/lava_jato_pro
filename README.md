@@ -1,11 +1,35 @@
-<div align="center">
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+# Lava Jato Pro - Sistema de Gestão Inteligente
 
-  <h1>Built with AI Studio</h2>
+Sistema profissional para gerenciamento de lava-rápido, focado em controle financeiro e dashboard de resultados.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## 🚀 Tecnologias
+- **Backend:** Python 3.11+, Flask, Flask-SQLAlchemy, Flask-Migrate
+- **Frontend:** HTML5, Tailwind CSS, JavaScript (Vanilla), Chart.js
+- **Banco de Dados:** SQLite (padrão)
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## 🛠️ Instalação Local
 
-</div>
+1. **Clone o repositório ou baixe os arquivos.**
+2. **Crie um ambiente virtual:**
+   ```bash
+   python -m venv venv
+   source venv/bin/activate  # Linux/Mac
+   venv\Scripts\activate     # Windows
+   ```
+3. **Instale as dependências:**
+   ```bash
+   pip install -r requirements.txt
+   ```
+4. **Inicialize o banco de dados:**
+   ```bash
+   python run.py --init-db
+   ```
+5. **Execute o sistema:**
+   ```bash
+   python run.py
+   ```
+   Acesse: `http://127.0.0.1:5000`
+
+## 👤 Créditos
+Desenvolvido por **João Layón**.
